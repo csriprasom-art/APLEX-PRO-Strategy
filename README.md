@@ -1,0 +1,2 @@
+# APLEX-PRO-Strategy
+Pine XAUUSD  BTC SET TFEX
